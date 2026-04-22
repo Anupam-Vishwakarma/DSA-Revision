@@ -159,7 +159,7 @@ export default function App() {
           }}>MASTER NOTES</span>
         </div>
 
-        <span style={{ color: '#334155', fontSize: 12 }}>Infosys 2026 · Python</span>
+        <span style={{ color: '#334155', fontSize: 12 }}>Python</span>
 
         <div style={{ flex: 1 }} />
 
